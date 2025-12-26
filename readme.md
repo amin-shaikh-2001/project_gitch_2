@@ -1,0 +1,1 @@
+This is our project. Used for learning Git.
